@@ -1,5 +1,7 @@
 # HIV-Prevalence-Modeling-for-Mbita-Subcounty
 
+**Scope and limitation:** This is an illustrative machine-learning study using synthetic data. Its model results and feature associations are not validated epidemiological estimates for Mbita Sub-County and should not be used to direct actual interventions without independent validation against suitable real-world data.
+
 **Project Background**
 
 Mbita Sub-County, Homa Bay County, Kenya, has one of the highest HIV prevalence rates in the country. Public health authorities face challenges due to sparse sub-county data. This project applied machine learning to predict HIV prevalence (%) using socio-demographic, behavioral, health-service, and environmental features, supporting data-driven planning for HIV prevention.
@@ -64,5 +66,10 @@ Extend the model to incorporate GIS or temporal data for improved precision.
 
 **Conclusion**
 
-Machine learning effectively predicts HIV prevalence at the sub-county level, enabling data-driven decision-making for public health planning. Insights from this project support targeted HIV prevention strategies in high-risk regions.
+This synthetic-data experiment demonstrates a machine-learning workflow for exploring sub-county HIV prevalence modeling. Real-world epidemiological data, independent validation, and appropriate public-health oversight are required before applying the results to prevention or resource-allocation decisions.
 
+## LinkedIn portfolio
+
+**Project title:** HIV Prevalence Modeling — Mbita Sub-County, Kenya
+
+Listed in the Projects section of [John Onyango Agumba’s LinkedIn profile](https://www.linkedin.com/in/john-agumba-jakobura/).
