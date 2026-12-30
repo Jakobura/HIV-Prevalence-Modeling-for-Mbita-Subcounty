@@ -36,33 +36,9 @@ Model Training & Evaluation: Built and tuned Random Forest model; evaluated usin
 Feature Importance Analysis: Identified key predictors of HIV prevalence, including male circumcision, poverty rate, and female education levels.
 
 
-**Key Findings**
+**Key Findings and Limitations**
 
-Higher male circumcision and female education levels correlate with lower HIV prevalence.
-
-
-Poverty and low health-service coverage are associated with higher prevalence.
-
-
-Behavioral factors like condom use and HIV testing frequency significantly impact prevalence predictions.
-
-
-Random Forest model achieved strong predictive performance and highlighted actionable features for targeted interventions.
-
-
-**Recommendations & Impact**
-
-Prioritize interventions in areas with high poverty and low male circumcision.
-
-
-Promote HIV testing and condom-use awareness programs.
-
-
-Allocate resources efficiently based on model predictions.
-
-
-Extend the model to incorporate GIS or temporal data for improved precision.
-
+The synthetic experiment illustrates how a Random Forest can learn relationships between simulated inputs and outputs. These relationships depend on synthetic data assumptions and are not observed associations, causal effects or estimates for Mbita. Real-world epidemiological validation is needed before making recommendations or allocating resources.
 
 **Conclusion**
 
