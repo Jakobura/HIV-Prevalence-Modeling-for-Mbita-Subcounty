@@ -1,0 +1,3 @@
+# Data and limitations
+
+This notebook describes a synthetic-data demonstration, not a surveillance dataset or a collection of patient records. See the [project notebook](Mbita%20Subcounty%20HIV%20Prevalence%20Prediction%20Project.ipynb) for generation, preparation and evaluation steps. Synthetic associations and scores cannot be interpreted as measured HIV prevalence, causation, or evidence for real resource allocation. Any follow-up with observed data must document provenance, ethics and permissions, appropriate splits and independent validation. Do not commit sensitive data. Avoid loading serialized model files from untrusted sources; use the notebook to inspect and reproduce the workflow.
