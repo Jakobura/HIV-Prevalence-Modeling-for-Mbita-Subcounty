@@ -1,5 +1,7 @@
 # HIV-Prevalence-Modeling-for-Mbita-Subcounty
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817629.svg)](https://doi.org/10.5281/zenodo.25817629)
+
 **Scope and limitation:** This is an illustrative machine-learning study using synthetic data. Its model results and feature associations are not validated epidemiological estimates for Mbita Sub-County and should not be used to direct actual interventions without independent validation against suitable real-world data.
 
 **Project Background**
@@ -70,3 +72,7 @@ See [reproducible examples and verification guidance](examples/README.md). These
 - Independent reproducibility and collaboration: [open research issue](https://github.com/Jakobura/HIV-Prevalence-Modeling-for-Mbita-Subcounty/issues/1).
 
 This is a research pre-release, not a production-ready or independently validated release. Existing licensing terms remain unchanged.
+
+## Archived software citation
+
+The exact GitHub release [v0.1.0-alpha.1](https://github.com/Jakobura/HIV-Prevalence-Modeling-for-Mbita-Subcounty/releases/tag/v0.1.0-alpha.1) is archived on Zenodo: **[10.5281/zenodo.25817629](https://doi.org/10.5281/zenodo.25817629)**. Cite this DOI when using that specific software archive.
